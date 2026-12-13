@@ -1,0 +1,6 @@
+streamlit
+tensorflow>=2.16,<2.18
+opencv-python-headless
+pillow
+numpy
+
