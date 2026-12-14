@@ -32,3 +32,7 @@ Komut çalışınca terminalde görünen yerel adresi tarayıcıda aç. Kaydedil
 Büyük TensorFlow/PyTorch modelleri ücretsiz bulut kaynak sınırlarına takılabilir. Yayına almadan önce uygulamayı yerelde çalıştırıp sonucu kontrol et.
 
 
+
+## Live app
+
+[Open the Face Mask Detection app](https://parcalino-face-mask-detection.streamlit.app/)
